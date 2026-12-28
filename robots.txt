@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kmonisha187-ship-it.github.io/GSA-June-Blog/sitemap.xml
