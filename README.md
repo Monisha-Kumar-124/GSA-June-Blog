@@ -2,8 +2,8 @@
 
 > **Issue 02 · Momentum & Makers** — A high-contrast chronological dispatch documenting Monisha Kumar's second month as a Google Student Ambassador 2026 at Sri Manakula Vinayagar Engineering College (SMVEC), Puducherry (GID: 5429).
 
-**Live Website:** https://kmonisha187-ship-it.github.io/GSA-June-Blog/  
-**Repository:** https://github.com/kmonisha187-ship-it/GSA-June-Blog
+**Live Website:** https://monisha-kumar-124.github.io/GSA-June-Blog/  
+**Repository:** https://github.com/Monisha-Kumar-124/GSA-June-Blog
 
 ---
 
@@ -78,7 +78,7 @@ No build step or package manager is required.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kmonisha187-ship-it/GSA-June-Blog.git
+git clone https://github.com/Monisha-Kumar-124/GSA-June-Blog.git
 cd GSA-June-Blog
 
 # 2. Serve locally (choose any option)
@@ -99,7 +99,7 @@ This project is structured as a static site ready for **GitHub Pages**:
 2. Under **Build and deployment**, select **Deploy from a branch**.
 3. Choose branch `main` and folder `/ (root)`, then click **Save**.
 4. GitHub Pages publishes the site at:  
-   **https://kmonisha187-ship-it.github.io/GSA-June-Blog/**
+   **https://monisha-kumar-124.github.io/GSA-June-Blog/**
 
 > Note: The existing Azure Static Web Apps workflow under `.github/workflows/` has been preserved unchanged.
 
