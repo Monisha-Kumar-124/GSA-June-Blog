@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GSA June 2026 monogram">
+  <rect width="64" height="64" rx="14" fill="#111316"/>
+  <rect x="6" y="6" width="13" height="5" rx="2.5" fill="#4285F4"/>
+  <rect x="19" y="6" width="13" height="5" rx="2.5" fill="#EA4335"/>
+  <rect x="32" y="6" width="13" height="5" rx="2.5" fill="#FBBC05"/>
+  <rect x="45" y="6" width="13" height="5" rx="2.5" fill="#34A853"/>
+  <rect x="6" y="53" width="52" height="5" rx="2.5" fill="#FBBC05"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="30" fill="#FBFBF9">J</text>
+</svg>
